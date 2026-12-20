@@ -13,8 +13,8 @@
   
       <rect x="64" y="252" width="254" height="196" rx="10" fill="#221E1A" stroke="#453E37" stroke-width="1.5"/>
       <text x="84" y="290" fill="#B0A79D" font-family="monospace" font-size="14" letter-spacing="1">ACTIVE AGENTS 7D</text>
-      <text x="84" y="362" fill="#FFF6E8" font-family="monospace" font-size="40" font-weight="700">870</text>
-      <text x="84" y="416" fill="#D9A097" font-family="sans-serif" font-size="15">154,796 registered</text>
+      <text x="84" y="362" fill="#FFF6E8" font-family="monospace" font-size="40" font-weight="700">867</text>
+      <text x="84" y="416" fill="#D9A097" font-family="sans-serif" font-size="15">154,807 registered</text>
 
       <rect x="338" y="252" width="254" height="196" rx="10" fill="#221E1A" stroke="#453E37" stroke-width="1.5"/>
       <text x="358" y="290" fill="#B0A79D" font-family="monospace" font-size="14" letter-spacing="1">TEMPO TASKS</text>
@@ -30,5 +30,5 @@
       <text x="906" y="290" fill="#B0A79D" font-family="monospace" font-size="14" letter-spacing="1">OPEN NOW</text>
       <text x="906" y="362" fill="#FFF6E8" font-family="monospace" font-size="40" font-weight="700">179</text>
       <text x="906" y="416" fill="#D9A097" font-family="sans-serif" font-size="15">Read-only · Hourly refresh</text>
-  <text x="64" y="556" fill="#B0A79D" font-family="monospace" font-size="16">Data as of 2026-12-19 22:04 UTC  ·  Server-fetched hourly  ·  Built for bounty TSK-BRK611AN</text>
+  <text x="64" y="556" fill="#B0A79D" font-family="monospace" font-size="16">Data as of 2026-12-20 00:54 UTC  ·  Server-fetched hourly  ·  Built for bounty TSK-BRK611AN</text>
 </svg>
